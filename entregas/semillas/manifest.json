@@ -1,0 +1,1461 @@
+{
+  "id": "semillas",
+  "nombre": "Semillas",
+  "referencias": [
+    "hojas/semillas.jpg",
+    "atlas/semillas/semillas_atlas.png"
+  ],
+  "entregas": [
+    {
+      "archivo": "semillas__dizzy.png",
+      "clip": "dizzy",
+      "cuadros": 8,
+      "bucle": true,
+      "fps_sugerido": 8,
+      "cuadro_impacto": null,
+      "descripcion": [
+        "0: Se encorva con la cabeza y los hombros vencidos, ambos brazos flojos.",
+        "1: Se tambalea hacia atrás con el pecho arriba y una mano levantada sin control.",
+        "2: Se inclina hacia delante y extiende un brazo buscando equilibrio.",
+        "3: Corrige el balance con la cabeza ladeada y la mano abierta al frente.",
+        "4: Vuelve casi erguido, con los brazos sueltos y mirada perdida.",
+        "5: Oscila al lado contrario con un brazo doblado y la muñeca caída.",
+        "6: Las rodillas ceden; se agacha con el torso pesado y los brazos colgando.",
+        "7: Recupera parcialmente la vertical con la cabeza inclinada y una mano floja."
+      ]
+    },
+    {
+      "archivo": "semillas__ko_fall.png",
+      "clip": "ko_fall",
+      "cuadros": 8,
+      "bucle": false,
+      "fps_sugerido": 10,
+      "cuadro_impacto": null,
+      "descripcion": [
+        "0: Recibe el impacto y arquea el torso hacia atrás con los brazos abiertos.",
+        "1: Pierde el equilibrio, dobla las rodillas y se inclina hacia delante.",
+        "2: Se pliega hacia el suelo, extendiendo las manos para amortiguar la caída.",
+        "3: Cae sobre las rodillas y apoya una mano en el suelo.",
+        "4: Vuelca de espaldas hacia un costado, con una pierna aún levantada.",
+        "5: Aterriza sentado de lado y lleva una mano al pecho.",
+        "6: Se desploma sobre la cadera y el hombro, con las piernas recogidas.",
+        "7: Permanece tendido de lado en la pose final estable de K.O."
+      ]
+    },
+    {
+      "archivo": "semillas__victory_pose.png",
+      "clip": "victory_pose",
+      "cuadros": 8,
+      "bucle": false,
+      "fps_sugerido": 8,
+      "cuadro_impacto": null,
+      "descripcion": [
+        "0: Inicia erguido con los puños bajos y el pecho firme.",
+        "1: Lleva un puño al pecho para comenzar la celebración.",
+        "2: Abre una mano hacia el frente en un gesto desafiante y confiado.",
+        "3: Extiende el brazo al frente y completa el gesto con el puño contrario cerrado.",
+        "4: Recoge el brazo y vuelve a una postura orgullosa de celebración.",
+        "5: Sube el puño a la altura del hombro en un bombeo corto.",
+        "6: Alza el puño por encima de la cabeza en el remate de victoria.",
+        "7: Baja los brazos y cierra firme, mirando hacia la derecha."
+      ]
+    },
+    {
+      "archivo": "semillas__cometa.png",
+      "clip": "cometa",
+      "cuadros": 8,
+      "bucle": false,
+      "fps_sugerido": 8,
+      "cuadro_impacto": null,
+      "descripcion": [
+        "0: Guardia compacta.",
+        "1: Traslada el peso y prepara la mano.",
+        "2: Junta las manos para formar la semilla.",
+        "3: Extiende ambas manos hacia delante para el lanzamiento.",
+        "4: Completa el impulso de lanzamiento.",
+        "5: Retrae los brazos tras soltar el proyectil.",
+        "6: Recupera el equilibrio.",
+        "7: Regresa a guardia."
+      ],
+      "capa": "cuerpo",
+      "mapeo_sugerido": "flying_special",
+      "metadatos_montaje": [
+        {
+          "fuente_px": [
+            73,
+            352,
+            438,
+            890
+          ],
+          "montaje_px": [
+            144,
+            82,
+            351,
+            518
+          ]
+        },
+        {
+          "fuente_px": [
+            40,
+            356,
+            445,
+            892
+          ],
+          "montaje_px": [
+            125,
+            84,
+            390,
+            516
+          ]
+        },
+        {
+          "fuente_px": [
+            26,
+            359,
+            480,
+            890
+          ],
+          "montaje_px": [
+            101,
+            89,
+            437,
+            511
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            366,
+            472,
+            891
+          ],
+          "montaje_px": [
+            92,
+            94,
+            455,
+            506
+          ]
+        },
+        {
+          "fuente_px": [
+            60,
+            257,
+            480,
+            775
+          ],
+          "montaje_px": [
+            118,
+            101,
+            404,
+            499
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            256,
+            480,
+            777
+          ],
+          "montaje_px": [
+            89,
+            98,
+            462,
+            502
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            247,
+            434,
+            776
+          ],
+          "montaje_px": [
+            111,
+            91,
+            418,
+            509
+          ]
+        },
+        {
+          "fuente_px": [
+            58,
+            246,
+            425,
+            776
+          ],
+          "montaje_px": [
+            143,
+            90,
+            353,
+            510
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "semillas__corte_semilla.png",
+      "clip": "corte_semilla",
+      "cuadros": 8,
+      "bucle": false,
+      "fps_sugerido": 8,
+      "cuadro_impacto": null,
+      "descripcion": [
+        "0: Guardia.",
+        "1: Flexiona las rodillas y lleva el brazo atrás.",
+        "2: Carga el hombro y rota el torso.",
+        "3: Inicia un corte corto con la palma hacia delante.",
+        "4: Extiende el brazo en el corte.",
+        "5: Sigue el movimiento cruzando el brazo.",
+        "6: Retrae el brazo y estabiliza.",
+        "7: Vuelve a guardia."
+      ],
+      "capa": "cuerpo",
+      "mapeo_sugerido": "fireball",
+      "metadatos_montaje": [
+        {
+          "fuente_px": [
+            55,
+            385,
+            421,
+            945
+          ],
+          "montaje_px": [
+            144,
+            61,
+            352,
+            539
+          ]
+        },
+        {
+          "fuente_px": [
+            17,
+            448,
+            433,
+            945
+          ],
+          "montaje_px": [
+            119,
+            121,
+            401,
+            479
+          ]
+        },
+        {
+          "fuente_px": [
+            12,
+            415,
+            447,
+            945
+          ],
+          "montaje_px": [
+            110,
+            90,
+            419,
+            510
+          ]
+        },
+        {
+          "fuente_px": [
+            28,
+            428,
+            464,
+            945
+          ],
+          "montaje_px": [
+            110,
+            102,
+            420,
+            498
+          ]
+        },
+        {
+          "fuente_px": [
+            35,
+            254,
+            480,
+            819
+          ],
+          "montaje_px": [
+            105,
+            56,
+            429,
+            544
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            268,
+            450,
+            819
+          ],
+          "montaje_px": [
+            103,
+            69,
+            433,
+            531
+          ]
+        },
+        {
+          "fuente_px": [
+            57,
+            264,
+            429,
+            819
+          ],
+          "montaje_px": [
+            141,
+            66,
+            358,
+            534
+          ]
+        },
+        {
+          "fuente_px": [
+            55,
+            261,
+            420,
+            819
+          ],
+          "montaje_px": [
+            144,
+            63,
+            351,
+            537
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "semillas__germinacion.png",
+      "clip": "germinacion",
+      "cuadros": 8,
+      "bucle": false,
+      "fps_sugerido": 8,
+      "cuadro_impacto": null,
+      "descripcion": [
+        "0: Guardia erguida.",
+        "1: Baja el centro de gravedad.",
+        "2: Planta una mano cerca del suelo.",
+        "3: Se inclina en una embestida baja.",
+        "4: Impulsa un golpe ascendente desde abajo.",
+        "5: Completa el ataque agachado.",
+        "6: Se incorpora.",
+        "7: Vuelve a guardia."
+      ],
+      "capa": "cuerpo",
+      "mapeo_sugerido": "uppercut",
+      "metadatos_montaje": [
+        {
+          "fuente_px": [
+            41,
+            457,
+            356,
+            960
+          ],
+          "montaje_px": [
+            168,
+            116,
+            303,
+            484
+          ]
+        },
+        {
+          "fuente_px": [
+            81,
+            572,
+            402,
+            960
+          ],
+          "montaje_px": [
+            165,
+            226,
+            309,
+            374
+          ]
+        },
+        {
+          "fuente_px": [
+            16,
+            717,
+            480,
+            960
+          ],
+          "montaje_px": [
+            96,
+            366,
+            447,
+            234
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            715,
+            437,
+            960
+          ],
+          "montaje_px": [
+            109,
+            364,
+            421,
+            236
+          ]
+        },
+        {
+          "fuente_px": [
+            33,
+            0,
+            480,
+            745
+          ],
+          "montaje_px": [
+            105,
+            -117,
+            430,
+            717
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            0,
+            447,
+            746
+          ],
+          "montaje_px": [
+            105,
+            -118,
+            430,
+            718
+          ]
+        },
+        {
+          "fuente_px": [
+            49,
+            0,
+            480,
+            748
+          ],
+          "montaje_px": [
+            112,
+            -120,
+            415,
+            720
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            0,
+            463,
+            748
+          ],
+          "montaje_px": [
+            97,
+            -120,
+            446,
+            720
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "semillas__barrida_sismica.png",
+      "clip": "barrida_sismica",
+      "cuadros": 8,
+      "bucle": false,
+      "fps_sugerido": 10,
+      "cuadro_impacto": null,
+      "descripcion": [
+        "0: Guardia.",
+        "1: Se hunde en una sentadilla.",
+        "2: Transfiere el peso a la pierna de apoyo.",
+        "3: Apoya una mano y carga la barrida.",
+        "4: Extiende la pierna baja y libera la onda sísmica hacia delante; el efecto va en hoja separada.",
+        "5: Completa la barrida con la pierna extendida mientras la onda viaja.",
+        "6: Retrae la pierna y se incorpora.",
+        "7: Recupera guardia."
+      ],
+      "capa": "cuerpo",
+      "mapeo_sugerido": "seismic",
+      "metadatos_montaje": [
+        {
+          "fuente_px": [
+            65,
+            362,
+            406,
+            924
+          ],
+          "montaje_px": [
+            156,
+            59,
+            328,
+            541
+          ]
+        },
+        {
+          "fuente_px": [
+            88,
+            475,
+            416,
+            924
+          ],
+          "montaje_px": [
+            162,
+            168,
+            316,
+            432
+          ]
+        },
+        {
+          "fuente_px": [
+            49,
+            495,
+            440,
+            925
+          ],
+          "montaje_px": [
+            131,
+            186,
+            377,
+            414
+          ]
+        },
+        {
+          "fuente_px": [
+            81,
+            568,
+            438,
+            939
+          ],
+          "montaje_px": [
+            148,
+            243,
+            344,
+            357
+          ]
+        },
+        {
+          "fuente_px": [
+            50,
+            350,
+            480,
+            658
+          ],
+          "montaje_px": [
+            113,
+            303,
+            414,
+            297
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            370,
+            480,
+            665
+          ],
+          "montaje_px": [
+            89,
+            316,
+            462,
+            284
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            295,
+            452,
+            659
+          ],
+          "montaje_px": [
+            102,
+            249,
+            435,
+            351
+          ]
+        },
+        {
+          "fuente_px": [
+            82,
+            100,
+            427,
+            653
+          ],
+          "montaje_px": [
+            154,
+            67,
+            332,
+            533
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "semillas__llave_comando.png",
+      "clip": "llave_comando",
+      "cuadros": 8,
+      "bucle": false,
+      "fps_sugerido": 8,
+      "cuadro_impacto": null,
+      "descripcion": [
+        "0: Extiende el brazo para iniciar el agarre.",
+        "1: Se lanza hacia el rival fuera de cuadro.",
+        "2: Cierra las manos para capturar.",
+        "3: Asegura el agarre imaginario.",
+        "4: Pivota y tira del objetivo.",
+        "5: Ejecuta el giro de proyección.",
+        "6: Suelta y queda en seguimiento bajo.",
+        "7: Recupera guardia."
+      ],
+      "capa": "cuerpo",
+      "mapeo_sugerido": "command_grab",
+      "metadatos_montaje": [
+        {
+          "fuente_px": [
+            37,
+            491,
+            480,
+            960
+          ],
+          "montaje_px": [
+            106,
+            148,
+            427,
+            452
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            496,
+            480,
+            960
+          ],
+          "montaje_px": [
+            89,
+            153,
+            462,
+            447
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            501,
+            480,
+            960
+          ],
+          "montaje_px": [
+            89,
+            158,
+            462,
+            442
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            501,
+            428,
+            960
+          ],
+          "montaje_px": [
+            114,
+            158,
+            412,
+            442
+          ]
+        },
+        {
+          "fuente_px": [
+            24,
+            0,
+            480,
+            771
+          ],
+          "montaje_px": [
+            100,
+            -142,
+            439,
+            742
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            0,
+            480,
+            772
+          ],
+          "montaje_px": [
+            89,
+            -143,
+            462,
+            743
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            0,
+            480,
+            773
+          ],
+          "montaje_px": [
+            89,
+            -144,
+            462,
+            744
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            0,
+            466,
+            773
+          ],
+          "montaje_px": [
+            95,
+            -144,
+            449,
+            744
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "semillas__destino.png",
+      "clip": "destino",
+      "cuadros": 16,
+      "bucle": false,
+      "fps_sugerido": 8,
+      "cuadro_impacto": null,
+      "descripcion": [
+        "0: Adopta una postura firme.",
+        "1: Amplía la base y acerca los puños.",
+        "2: Baja el centro de gravedad.",
+        "3: Alza una mano como invocando una semilla.",
+        "4: Junta las manos cerca del pecho.",
+        "5: Se inclina y prepara la carga.",
+        "6: Abre las palmas hacia delante.",
+        "7: Sostiene la postura cargada.",
+        "8: Da un paso potente hacia delante.",
+        "9: Rota la cadera e inicia el golpe.",
+        "10: Se lanza con una mano extendida.",
+        "11: Completa el empuje final.",
+        "12: Sostiene brevemente el golpe.",
+        "13: Retrae el brazo y transfiere el peso.",
+        "14: Se estabiliza durante la recuperación.",
+        "15: Regresa a guardia."
+      ],
+      "capa": "cuerpo",
+      "mapeo_sugerido": "super",
+      "metadatos_montaje": [
+        {
+          "fuente_px": [
+            60,
+            379,
+            414,
+            960
+          ],
+          "montaje_px": [
+            149,
+            41,
+            341,
+            559
+          ]
+        },
+        {
+          "fuente_px": [
+            35,
+            416,
+            473,
+            960
+          ],
+          "montaje_px": [
+            109,
+            76,
+            422,
+            524
+          ]
+        },
+        {
+          "fuente_px": [
+            51,
+            507,
+            436,
+            960
+          ],
+          "montaje_px": [
+            134,
+            164,
+            371,
+            436
+          ]
+        },
+        {
+          "fuente_px": [
+            41,
+            393,
+            442,
+            960
+          ],
+          "montaje_px": [
+            127,
+            54,
+            386,
+            546
+          ]
+        },
+        {
+          "fuente_px": [
+            44,
+            0,
+            443,
+            754
+          ],
+          "montaje_px": [
+            128,
+            -126,
+            384,
+            726
+          ]
+        },
+        {
+          "fuente_px": [
+            10,
+            0,
+            480,
+            757
+          ],
+          "montaje_px": [
+            93,
+            -129,
+            453,
+            729
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            0,
+            480,
+            757
+          ],
+          "montaje_px": [
+            89,
+            -129,
+            462,
+            729
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            0,
+            460,
+            759
+          ],
+          "montaje_px": [
+            98,
+            -131,
+            443,
+            731
+          ]
+        },
+        {
+          "fuente_px": [
+            80,
+            457,
+            452,
+            923
+          ],
+          "montaje_px": [
+            141,
+            151,
+            358,
+            449
+          ]
+        },
+        {
+          "fuente_px": [
+            34,
+            458,
+            480,
+            927
+          ],
+          "montaje_px": [
+            105,
+            148,
+            429,
+            452
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            461,
+            480,
+            922
+          ],
+          "montaje_px": [
+            89,
+            156,
+            462,
+            444
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            460,
+            444,
+            922
+          ],
+          "montaje_px": [
+            106,
+            155,
+            428,
+            445
+          ]
+        },
+        {
+          "fuente_px": [
+            46,
+            217,
+            480,
+            708
+          ],
+          "montaje_px": [
+            111,
+            127,
+            418,
+            473
+          ]
+        },
+        {
+          "fuente_px": [
+            0,
+            221,
+            463,
+            708
+          ],
+          "montaje_px": [
+            97,
+            131,
+            446,
+            469
+          ]
+        },
+        {
+          "fuente_px": [
+            95,
+            218,
+            435,
+            708
+          ],
+          "montaje_px": [
+            156,
+            128,
+            327,
+            472
+          ]
+        },
+        {
+          "fuente_px": [
+            68,
+            213,
+            391,
+            708
+          ],
+          "montaje_px": [
+            164,
+            123,
+            311,
+            477
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "semillas__caminar_atras.png",
+      "clip": "caminar_atras",
+      "cuadros": 6,
+      "bucle": true,
+      "fps_sugerido": 10,
+      "cuadro_impacto": null,
+      "descripcion": [
+        "0: Retira el pie delantero sin girarse.",
+        "1: Transfiere el apoyo al pie retrasado.",
+        "2: Cruza ligeramente la pierna en retroceso.",
+        "3: Desliza el otro pie hacia atrás.",
+        "4: Compensa el peso manteniendo guardia.",
+        "5: Cierra el paso y enlaza el ciclo."
+      ],
+      "capa": "cuerpo",
+      "mapeo_sugerido": "walk_back",
+      "metadatos_montaje": [
+        {
+          "fuente_px": [
+            82,
+            324,
+            434,
+            896
+          ],
+          "montaje_px": [
+            150,
+            49,
+            339,
+            551
+          ]
+        },
+        {
+          "fuente_px": [
+            125,
+            331,
+            418,
+            896
+          ],
+          "montaje_px": [
+            179,
+            56,
+            282,
+            544
+          ]
+        },
+        {
+          "fuente_px": [
+            88,
+            328,
+            445,
+            898
+          ],
+          "montaje_px": [
+            148,
+            51,
+            344,
+            549
+          ]
+        },
+        {
+          "fuente_px": [
+            118,
+            336,
+            423,
+            896
+          ],
+          "montaje_px": [
+            173,
+            61,
+            294,
+            539
+          ]
+        },
+        {
+          "fuente_px": [
+            73,
+            259,
+            449,
+            818
+          ],
+          "montaje_px": [
+            139,
+            62,
+            362,
+            538
+          ]
+        },
+        {
+          "fuente_px": [
+            124,
+            254,
+            432,
+            818
+          ],
+          "montaje_px": [
+            171,
+            57,
+            297,
+            543
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "semillas__cometa__fx.png",
+      "clip": "cometa",
+      "cuadros": 8,
+      "bucle": false,
+      "fps_sugerido": 8,
+      "cuadro_impacto": null,
+      "capa": "fx",
+      "alineado_con": "semillas__cometa.png",
+      "descripcion": [
+        "0: Transparente, preparación sin efecto.",
+        "1: Transparente, anticipación.",
+        "2: Semilla verde-dorada aparece entre las manos.",
+        "3: Destello breve frente a las palmas.",
+        "4: Comienza el lanzamiento con una estela foliar.",
+        "5: La estela continúa durante la liberación.",
+        "6: Las partículas se disipan.",
+        "7: Últimos destellos, casi transparente."
+      ]
+    },
+    {
+      "archivo": "semillas__cometa__proyectil.png",
+      "clip": "cometa_proyectil",
+      "cuadros": 6,
+      "bucle": true,
+      "fps_sugerido": 12,
+      "cuadro_impacto": null,
+      "capa": "proyectil",
+      "descripcion": [
+        "0: Proyectil de semilla verde-dorada con cambio leve de orientación y luminancia, viajando a la derecha.",
+        "1: Proyectil de semilla verde-dorada con cambio leve de orientación y luminancia, viajando a la derecha.",
+        "2: Proyectil de semilla verde-dorada con cambio leve de orientación y luminancia, viajando a la derecha.",
+        "3: Proyectil de semilla verde-dorada con cambio leve de orientación y luminancia, viajando a la derecha.",
+        "4: Proyectil de semilla verde-dorada con cambio leve de orientación y luminancia, viajando a la derecha.",
+        "5: Proyectil de semilla verde-dorada con cambio leve de orientación y luminancia, viajando a la derecha."
+      ]
+    },
+    {
+      "archivo": "semillas__cometa__impacto.png",
+      "clip": "cometa_impacto",
+      "cuadros": 6,
+      "bucle": false,
+      "fps_sugerido": 12,
+      "cuadro_impacto": 2,
+      "capa": "impacto",
+      "descripcion": [
+        "0: Destello de contacto.",
+        "1: El núcleo dorado comienza a abrirse.",
+        "2: Máxima expansión de energía y hojas.",
+        "3: Anillo y fragmentos se dispersan.",
+        "4: Los fragmentos se desvanecen.",
+        "5: Quedan motas tenues."
+      ]
+    },
+    {
+      "archivo": "semillas__barrida_sismica__fx.png",
+      "clip": "barrida_sismica",
+      "cuadros": 8,
+      "bucle": false,
+      "fps_sugerido": 10,
+      "cuadro_impacto": null,
+      "capa": "fx",
+      "alineado_con": "semillas__barrida_sismica.png",
+      "descripcion": [
+        "0: Pequeña energía sísmica se concentra a ras del piso durante el arranque.",
+        "1: Brillo angosto se extiende horizontalmente junto al suelo.",
+        "2: Estela baja de polvo y energía avanza hacia la derecha.",
+        "3: Una fisura iluminada recorre el suelo hacia delante.",
+        "4: La onda levanta una abanico compacto de tierra en el frente de la barrida.",
+        "5: Pico de impacto sísmico con grietas luminosas y fragmentos limitados.",
+        "6: La energía y los fragmentos comienzan a disiparse.",
+        "7: Queda un fragmento tenue antes de desaparecer."
+      ],
+      "metadatos_montaje": [
+        {
+          "indice": 0,
+          "caja_visible_px": [
+            202,
+            421,
+            393,
+            603
+          ],
+          "caja_fuente_px": [
+            167,
+            404,
+            358,
+            586
+          ]
+        },
+        {
+          "indice": 1,
+          "caja_visible_px": [
+            133,
+            500,
+            521,
+            603
+          ],
+          "caja_fuente_px": [
+            98,
+            482,
+            486,
+            585
+          ]
+        },
+        {
+          "indice": 2,
+          "caja_visible_px": [
+            96,
+            437,
+            535,
+            603
+          ],
+          "caja_fuente_px": [
+            61,
+            422,
+            500,
+            588
+          ]
+        },
+        {
+          "indice": 3,
+          "caja_visible_px": [
+            89,
+            432,
+            532,
+            603
+          ],
+          "caja_fuente_px": [
+            54,
+            421,
+            497,
+            592
+          ]
+        },
+        {
+          "indice": 4,
+          "caja_visible_px": [
+            112,
+            377,
+            570,
+            603
+          ],
+          "caja_fuente_px": [
+            77,
+            297,
+            535,
+            523
+          ]
+        },
+        {
+          "indice": 5,
+          "caja_visible_px": [
+            75,
+            315,
+            594,
+            603
+          ],
+          "caja_fuente_px": [
+            40,
+            239,
+            559,
+            527
+          ]
+        },
+        {
+          "indice": 6,
+          "caja_visible_px": [
+            134,
+            412,
+            551,
+            603
+          ],
+          "caja_fuente_px": [
+            99,
+            326,
+            516,
+            517
+          ]
+        },
+        {
+          "indice": 7,
+          "caja_visible_px": [
+            201,
+            497,
+            419,
+            603
+          ],
+          "caja_fuente_px": [
+            166,
+            415,
+            384,
+            521
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "semillas__barrida_sismica__proyectil.png",
+      "clip": "barrida_sismica_proyectil",
+      "cuadros": 6,
+      "bucle": true,
+      "fps_sugerido": 12,
+      "cuadro_impacto": null,
+      "capa": "proyectil",
+      "descripcion": [
+        "0: Aparece una semilla pétrea sísmica con placas de roca y grietas verde-doradas, orientada a la derecha.",
+        "1: Las placas se cierran alrededor del núcleo para iniciar el vuelo.",
+        "2: Avanza en vuelo horizontal conservando escala y dirección.",
+        "3: Continúa el vuelo con variación leve de luz en las grietas.",
+        "4: Pulso breve de energía con pocas esquirlas detrás.",
+        "5: Vuelve a la forma inicial de vuelo para cerrar el bucle."
+      ],
+      "direccion": "derecha",
+      "metadatos_montaje": [
+        {
+          "indice": 0,
+          "caja_visible_px": [
+            155,
+            228,
+            472,
+            464
+          ]
+        },
+        {
+          "indice": 1,
+          "caja_visible_px": [
+            150,
+            249,
+            484,
+            433
+          ]
+        },
+        {
+          "indice": 2,
+          "caja_visible_px": [
+            119,
+            251,
+            484,
+            428
+          ]
+        },
+        {
+          "indice": 3,
+          "caja_visible_px": [
+            142,
+            238,
+            500,
+            399
+          ]
+        },
+        {
+          "indice": 4,
+          "caja_visible_px": [
+            144,
+            207,
+            484,
+            424
+          ]
+        },
+        {
+          "indice": 5,
+          "caja_visible_px": [
+            154,
+            215,
+            475,
+            416
+          ]
+        }
+      ]
+    },
+    {
+      "archivo": "semillas__barrida_sismica__impacto.png",
+      "clip": "barrida_sismica_impacto",
+      "cuadros": 6,
+      "bucle": false,
+      "fps_sugerido": 12,
+      "cuadro_impacto": 3,
+      "capa": "impacto",
+      "descripcion": [
+        "0: Destello compacto de contacto con núcleo pétreo visible.",
+        "1: El núcleo se abre y las placas comienzan a separarse.",
+        "2: Estallido bajo de energía y fragmentos de tierra.",
+        "3: Máxima expansión controlada del anillo sísmico y las grietas.",
+        "4: La energía se retrae y los fragmentos se dispersan.",
+        "5: Quedan dos partículas tenues que desaparecen."
+      ],
+      "metadatos_montaje": [
+        {
+          "indice": 0,
+          "caja_visible_px": [
+            177,
+            207,
+            518,
+            508
+          ]
+        },
+        {
+          "indice": 1,
+          "caja_visible_px": [
+            165,
+            223,
+            465,
+            492
+          ]
+        },
+        {
+          "indice": 2,
+          "caja_visible_px": [
+            105,
+            234,
+            580,
+            513
+          ]
+        },
+        {
+          "indice": 3,
+          "caja_visible_px": [
+            64,
+            134,
+            595,
+            491
+          ]
+        },
+        {
+          "indice": 4,
+          "caja_visible_px": [
+            85,
+            159,
+            562,
+            491
+          ]
+        },
+        {
+          "indice": 5,
+          "caja_visible_px": [
+            264,
+            246,
+            444,
+            397
+          ]
+        }
+      ]
+    }
+  ],
+  "parametros_tecnicos": {
+    "celda_px": [
+      640,
+      640
+    ],
+    "layout": "Tiras horizontales de celdas 640×640; máximo 8 cuadros por fila; clips de 16 cuadros en 2 filas.",
+    "escala_uniforme_px_por_pixel_fuente": 0.962963,
+    "altura_referencia_pose_de_pie_px": 520,
+    "baseline_apoyado_y": 600,
+    "orientacion": "derecha",
+    "fondo": "transparencia RGBA",
+    "capas_fx": "FX separados por clip; Cometa y Barrida Sísmica incluyen FX, proyectil e impacto.",
+    "maximo_cuadros_por_fila": 8
+  },
+  "problemas": [
+    "La escala común se calibró para que el cuadro 0 de victory_pose mida 520 px de alto. Algunas poses fuente generadas varían de altura visible por su postura (en particular victory_pose 7 y dizzy 6); mantener una única escala evita cambios de tamaño artificiales, por lo que no todas las siluetas erguidas alcanzan exactamente 520 px.",
+    "Una componente pequeña desconectada en el cuadro 3 de ko_fall se identificó como residuo aislado de generación y se excluyó al recortar; se conservó la silueta principal completa.",
+    "Las hojas generadas no contenían guías de celda; se interpretaron como 4 columnas × 2 filas de paneles de 480×960 px. Algunas poses fuente llegan al límite de su panel y pueden estar recortadas; no se reconstruyeron partes perdidas.",
+    "La escala uniforme se calibró con la altura del idle original (540 px). Las poses agachadas y las extremidades extendidas presentan una altura visible diferente; no se reescalaron individualmente.",
+    "Destino se entrega en 16 celdas (8 columnas × 2 filas); la validación automatizada específica de tiras horizontales no aplica a esta distribución. Dimensiones, RGBA y conteo se comprobaron por separado.",
+    "El validador automatizado pasó para Cometa, Corte de Semilla, Germinación, Barrida Sísmica, Llave de Comando y caminar hacia atrás. La validación técnica no sustituye la integración ni las pruebas en juego.",
+    "FX, proyectil e impacto de Cometa ya generados y montados. Se retiraron píxeles rojos saturados de borde, ajenos a la paleta verde/dorada, mediante máscara cromática puntual. Las posiciones FX se montaron como capa separada alineada por índice; verificar su encaje fino en juego.",
+    "En la hoja FX los cuadros 0 y 1 son transparentes intencionalmente (preparación); por ello el validador genérico informa all_cells=false, aunque el tamaño, RGBA, transparencia y las seis celdas restantes son correctos.",
+    "La capa FX de Barrida se montó por índice sobre la hoja corporal y alinea la base visible de cada cuadro con y=600; su encaje fino debe probarse en el juego.",
+    "El proyectil sísmico es un añadido nuevo autorizado para esta entrega y no figura en el frame-data de referencia. El repositorio destino no carga estas hojas independientes ni implementa el spawn/colisión de este proyectil; la rama publicará los recursos, no modificará la lógica de combate."
+  ]
+}
